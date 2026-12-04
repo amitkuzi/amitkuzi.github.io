@@ -130,16 +130,18 @@ svg text { direction: ltr; unicode-bidi: isolate; }
 .grid > * { min-inline-size: 0; }
 
 :root{
-  --ground:#f4efe7; --raised:#fff; --base:#221e1a;
-  --line:#e0d6c6; --line-strong:#c9bca6;
-  --fg:#221e1a; --fg2:#6e6357;
-  --fg-on-base:#b5a797; --fg-on-base-strong:#f2a97c;
-  --ember:#e4632d; --ember-ink:#b8431a; --brass:#c9a227; --brass-ink:#7a5c0e; --on-ember:#1a1210;
+  --ground:#e6eae9; --raised:#fff; --base:#1c2125;
+  --line:#cdd3d2; --line-strong:#b4bcbd; --line-control:#879094;
+  --fg:#1b2024; --fg2:#586066;
+  --fg-on-base:#a7b0b4; --fg-on-base-strong:#f2a97c;
+  --ember:#e4632d; --ember-ink:#a93d17; --brass:#c9a227; --brass-ink:#7a5c0e; --on-ember:#1a1210; --cool:#1f6457; --error-ink:#9b1c1c;
   --rule:3px; --measure:54ch;
   --font-display:Archivo,system-ui,sans-serif;
   --font-body:'Public Sans',system-ui,sans-serif;
   --font-he:Rubik,system-ui,sans-serif;
 }
+:root{accent-color:var(--ember);caret-color:var(--ember-ink);scrollbar-color:var(--line-control) var(--ground)}
+::selection{background:var(--ember);color:var(--on-ember)}
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:var(--ground);color:var(--fg);font-family:var(--font-body);font-weight:400;
      line-height:1.6;-webkit-font-smoothing:antialiased}
@@ -149,7 +151,7 @@ body{background:var(--ground);color:var(--fg);font-family:var(--font-body);font-
 .contour{position:absolute;inset-inline-end:-118px;top:-56px;width:680px;height:580px;pointer-events:none;opacity:.62}
 .contour path{fill:none;stroke:#f2a97c;stroke-width:.85;vector-effect:non-scaling-stroke}
 .strata--light{background:repeating-linear-gradient(to bottom,
-   transparent 0 3px, rgba(34,30,26,.05) 3px 4px);height:34px}
+   transparent 0 3px, rgba(28,33,37,.05) 3px 4px);height:34px}
 
 /* ---------- masthead ---------- */
 .mast{background:var(--base);color:var(--fg-on-base);position:relative;overflow:hidden}
@@ -165,11 +167,11 @@ body{background:var(--ground);color:var(--fg);font-family:var(--font-body);font-
 .role{font-family:var(--font-display);font-weight:600;font-size:19px;letter-spacing:.008em;
   color:var(--fg-on-base-strong);margin-top:22px}
 .bio{max-width:56ch;font-size:15.5px;line-height:1.62;color:var(--fg-on-base);margin-top:20px}
-.sameas{display:flex;gap:0;margin-top:34px;border-top:1px solid rgba(181,167,151,.24);
-  border-bottom:1px solid rgba(181,167,151,.24)}
+.sameas{display:flex;gap:0;margin-top:34px;border-top:1px solid rgba(167,176,180,.24);
+  border-bottom:1px solid rgba(167,176,180,.24)}
 .sameas a{flex:1;padding:16px 0;font-family:var(--font-display);font-weight:600;font-size:12px;
   letter-spacing:.13em;text-transform:uppercase;color:#fff;text-decoration:none;
-  border-inline-end:1px solid rgba(181,167,151,.24)}
+  border-inline-end:1px solid rgba(167,176,180,.24)}
 .sameas a:last-child{border-inline-end:0}
 .sameas a span{color:var(--fg-on-base-strong);margin-inline-end:9px}
 
@@ -386,7 +388,7 @@ footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-s
       <div class="fm">Selected software projects, tools and Agent Skills. More about me at amitkuzi.com.</div>
     </div>
     <div class="fr">
-      Amit Kuzi<br>Holon · Israel<br>Since 1997<br><span id="release">Version 1.1.3 &middot; 2026-12-04</span>
+      Amit Kuzi<br>Holon · Israel<br>Since 1997<br><span id="release">Version 1.1.4 &middot; 2026-12-04</span>
     </div>
   </div>
 </footer>
