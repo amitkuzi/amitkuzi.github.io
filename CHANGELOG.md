@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.5 - 2026-12-10
+
+- Copy review (draft skill, approved by Amit Kuzi): meta and social descriptions, bio, tool cards, Source and Printed descriptions, section notes and footer rewritten to say what each item does for the reader.
+- Add a Contact link to the masthead and make amitkuzi.com a link in the footer.
+- Skills: cards show a human-facing `summaries` entry from `skills-reviewed.json` when present; SKILL.md descriptions stay agent-facing. Add a one-line explanation of Agent Skills.
+- Printed: one meta format per card (`Platform · License`); MakerWorld designs carry CC BY-NC 4.0 as confirmed by Amit Kuzi on 2026-12-10.
+- OneWall copy lists STL and 3MF export only.
+
 ## 1.1.4 - 2026-12-04
 
 - Palette direction B "hot on cold": cool aluminium ground (`#e6eae9`) and graphite band (`#1c2125`) replace warm paper and charcoal; ember and brass (the logo) unchanged. `--ember-ink` darkened to `#a93d17` to stay above 4.5:1 on the new ground. Selection, caret and scrollbar themed from the palette; favicon tile follows the graphite band.

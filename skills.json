@@ -7,42 +7,49 @@
       "id": "csharp-standards",
       "name": "csharp-standards",
       "description": "Team coding standards for .NET/C# work — the Manager/Engine/Accessor three-layer architecture, immutable records and DTOs, async and CancellationToken rules, structured logging, testing requirements, and the counter-model review workflow. Use this skill for ANY task that writes, refactors, reviews, or plans C#/.NET code, adds a service or interface, touches data access, or produces a test plan — even when the user does not mention standards, architecture, or conventions explicitly.",
+      "summary": "My .NET/C# team standards as an agent skill: Manager/Engine/Accessor layering, immutable records, async and CancellationToken rules, structured logging, test requirements and a second-model review.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/csharp-standards"
     },
     {
       "id": "adhd-hebrew",
       "name": "hebrew-adhd",
       "description": "Ultra-concise, BLUF-first, scannable Hebrew responses optimized for an ADHD reader. Use for conversational answers, explanations, summaries, comparisons, and recommendations. Also decodes text typed in the wrong Hebrew/English keyboard layout. Do NOT use for code output, formal deliverables written to inbox/, or long-form documents.",
+      "summary": "Makes an agent answer in short, scannable Hebrew with the bottom line first, for readers with ADHD. It also fixes text typed in the wrong Hebrew/English keyboard layout.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/adhd-hebrew"
     },
     {
       "id": "refactor",
       "name": "refactor",
       "description": "Behavior-preserving refactoring that makes code simple, human, readable, debuggable and maintainable — Clean Code and SOLID (Uncle Bob) applied to every function, public/main/interface functions turned into story-like orchestration functions built from small well-named calls, pure \"engine\" logic separated from \"accessor\" I/O (DB, storage, network, screen rendering), and repeated code unified into small helpers. Use whenever the user asks to refactor, clean up, simplify, humanize, untangle, \"make readable/maintainable\", split a long function, remove duplication, or review code for clean-code/SOLID — in any language — even if they don't name this skill.",
+      "summary": "Behaviour-preserving refactoring in any language: long functions become short, well-named steps, pure logic is split from I/O, and duplicated code becomes small helpers. Based on Clean Code and SOLID.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/refactor"
     },
     {
       "id": "report",
       "name": "report",
       "description": "Produce a structured Hebrew report — status, research, comparison/decision, post-mortem, or periodic summary — gathered from connected tools and the web, delivered as a Markdown document in inbox/. Use whenever the user asks for a דוח / report / סקירה / סיכום מצב, or invokes /report by name. A short factual question is not a report; answer it directly instead.",
+      "summary": "Gathers information from connected tools and the web and writes a structured Hebrew report — status, research, comparison, post-mortem or periodic summary — as a Markdown document.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/report"
     },
     {
       "id": "slant3d",
       "name": "slant3d",
       "description": "Review and adapt STEP/STP, STL, and 3MF models for repeatable FDM production using FreeCAD and Blender. Use when a CAD model must be assessed, redesigned, repaired, oriented, or prepared for reliable batch printing.",
+      "summary": "Prepares STEP, STL and 3MF models for repeatable FDM batch printing: assess, repair, redesign and orient them with FreeCAD and Blender.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/slant3d"
     },
     {
       "id": "stage-gate",
       "name": "stage-gate",
       "description": "Mandatory end-of-stage checkpoint for any multi-stage development mission. Runs a behavior-preserving refactor pass (the `refactor` skill) on the stage's code, then an independent adversarial review AND a usability/main-use-case pass, scores 0-100, fixes and re-tests in a loop until the score clears 90 with no blocker/critical, logs every iteration, then runs a live demo and stops for the human's explicit approval before the next stage starts. Use automatically at the end of every development stage/milestone — do not wait to be asked.",
+      "summary": "A checkpoint at the end of each development stage: refactor, adversarial review and a usability check, scored 0–100 and repeated until it clears 90, then a live demo and human sign-off before the next stage.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/stage-gate"
     },
     {
       "id": "visual-manual",
       "name": "visual-manual",
       "description": "Create branded visual LEGO/IKEA-style manuals for instructions, installation, assembly, and how-to procedures (הוראות, תהליך התקנה, הרכבה, מדריך), delivering HTML and PDF in Hebrew and English by default. Applies to physical builds and software setup, not requests to edit agent/system instructions.",
+      "summary": "Writes LEGO/IKEA-style picture manuals for assembly, installation and setup — physical builds or software — as HTML and PDF, in Hebrew and English.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/visual-manual"
     }
   ]

@@ -13,7 +13,7 @@ points there rather than declaring a competing identity.
 
 - **OneWall** — https://amitkuzi.github.io/OneWall/ — browser-based parametric customizer for
   vase-mode bins/containers and Gridfinity bins and baseplates. OpenSCAD model re-implemented in
-  JavaScript, Three.js preview, client-side CSG, export to STL / STEP / 3MF.
+  JavaScript, Three.js preview, client-side CSG, export to STL / 3MF.
   Docs: https://amitkuzi.github.io/OneWall/about.html · Source: https://github.com/amitkuzi/OneWall
 - **localViewer** — https://amitkuzi.github.io/localViewer/ — local-first viewer for Markdown,
   YAML, CSV, STL, 3MF, STEP, OpenSCAD and images. Files are parsed in the browser and never
@@ -27,24 +27,24 @@ non-fork repositories are included; new pins are not added automatically.
 ## Printed designs
 
 - **Top Hat for Elegoo Centauri Carbon 1 with CANVAS** - https://www.printables.com/model/1900377-top-hat-for-elegoo-centauri-carbon-1-with-canvas
-  Original PETG-CF modular top cover with mounting panels and connectors. Includes STL and 3MF files. Original design by Amit Kuzi; Printables license: CC BY 4.0.
+  Modular top hat for the Elegoo Centauri Carbon with CANVAS. It keeps heat in the print chamber, so you can print engineering filaments such as PC, PA and ABS. PETG-CF, with mounting panels and connectors; STL and 3MF included. Original design by Amit Kuzi; license: CC BY 4.0.
   MakerWorld: https://makerworld.com/en/models/3539119-top-hat-for-elegoo-centauri-carbon-1-with-canvas#profileId-4047634
 - **Poop Collector for Elegoo Centauri Carbon with CANVAS** - https://www.printables.com/model/1900409-poop-collector-for-elegoo-centauri-carbon-with-can
-  Magnetic purge-waste collector. Includes an STL file and the original ElegooSlicer 3MF project. Original design by Amit Kuzi; Printables license: CC BY 4.0.
+  A magnetic bin that catches the printer's purge waste. STL plus the original ElegooSlicer 3MF project. Original design by Amit Kuzi; license: CC BY 4.0.
   MakerWorld: https://makerworld.com/en/models/3539364-canvas-poop-collector-for-elegoo-centauri-carbon
 
 - **OneWall - Vase-Mode Bins + Gridfinity Creator** - https://www.printables.com/model/1785076-onewall-vase-mode-bins-gridfinity-creator-parametr
-  Parametric vase-mode bins and containers generated with OneWall. Adjust dimensions and wall textures, then export a printable model. Original design by Amit Kuzi, corroborated by source history and publication records.
+  Vase-mode bins and containers made with OneWall. Set your own size and wall texture, then export the model. Original design by Amit Kuzi; MakerWorld license: CC BY-NC 4.0.
   MakerWorld: https://makerworld.com/en/models/2948815-onewall-vase-mode-bin-container-customizer
 
 - **Vacuum Valve for Bag or Container** - https://makerworld.com/en/models/2611095-vacuum-valve-for-bag-or-container
-  A printable one-way valve for pulling air out of a storage bag or container. Original design by Amit Kuzi.
+  A printable one-way valve for pulling air out of a storage bag or container. Original design by Amit Kuzi; MakerWorld license: CC BY-NC 4.0.
 - **Helmet Donut (TPU Edition)** - https://makerworld.com/en/models/2584800-helmet-donut-tpu-edition
-  A TPU ring that keeps a helmet off the floor and off its shell. Original design by Amit Kuzi.
+  A flexible TPU ring the helmet sits in, so its shell never touches the floor. Original design by Amit Kuzi; MakerWorld license: CC BY-NC 4.0.
 - **Sleek Under-Desk Headphone Hanger** - https://makerworld.com/en/models/2568791-sleek-under-desk-headphone-hanger
-  A low-profile hanger that mounts under a desk edge and keeps headphones off the work surface. Original design by Amit Kuzi.
+  A low-profile hanger that mounts under a desk edge and keeps headphones off the work surface. Original design by Amit Kuzi; MakerWorld license: CC BY-NC 4.0.
 - **Pour-Over Coffee Glass Stabilizer Ring** - https://makerworld.com/en/models/2494091-pour-over-coffee-glass-stabilizer-ring
-  A ring that steadies a pour-over cone on a glass carafe. Original design by Amit Kuzi.
+  A ring that steadies a pour-over cone on a glass carafe. Original design by Amit Kuzi; MakerWorld license: CC BY-NC 4.0.
 
 Authorship reviewed on 2026-11-06; Amit Kuzi confirmed authorship of all five earlier designs.
 Source and confirmation provenance is recorded in models.json.

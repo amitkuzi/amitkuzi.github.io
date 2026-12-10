@@ -81,7 +81,8 @@ export function renderSkillCards(skills, branch) {
   const branchLabel = escapeHtml(branch);
   return skills.map((skill) => {
     const name = escapeHtml(skill.name);
-    const description = escapeHtml(skill.description);
+    // A reviewed human-facing summary wins; the SKILL.md description is written for agents.
+    const description = escapeHtml(skill.summary || skill.description);
     const repo = escapeHtml(skill.repo);
     return `      <div class="repo"><div class="rn"><a href="${repo}">${name}</a></div>\n` +
       `        <div class="rd">${description}</div>\n` +
@@ -123,7 +124,7 @@ async function fetchText(fetchImpl, url) {
   return response.text();
 }
 
-export async function loadPublicSkills(fetchImpl, reviewedSkills) {
+export async function loadPublicSkills(fetchImpl, reviewedSkills, summaries = {}) {
   if (!Array.isArray(reviewedSkills) || reviewedSkills.length === 0 ||
       reviewedSkills.some((id) => typeof id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(id)) ||
       new Set(reviewedSkills).size !== reviewedSkills.length) {
@@ -151,9 +152,11 @@ export async function loadPublicSkills(fetchImpl, reviewedSkills) {
     const folder = skillPath.split('/')[0];
     const source = await fetchText(fetchImpl, `https://raw.githubusercontent.com/${OWNER}/${REPOSITORY}/${sourceCommit}/${skillPath}`);
     const metadata = parseSkillFrontmatter(source, folder);
+    const summary = typeof summaries?.[folder] === 'string' && summaries[folder].trim() ? summaries[folder].trim() : undefined;
     return {
       id: folder,
       ...metadata,
+      ...(summary ? { summary } : {}),
       repo: `https://github.com/${OWNER}/${REPOSITORY}/tree/${encodeURIComponent(branch)}/${encodeURIComponent(folder)}`
     };
   }));
@@ -171,7 +174,7 @@ export async function syncSkills({ fetchImpl = fetch, rootDir } = {}) {
   const indexPath = resolve(projectRoot, 'index.html');
   const skillsPath = resolve(projectRoot, 'skills.json');
   const review = JSON.parse(await readFile(resolve(projectRoot, 'skills-reviewed.json'), 'utf8'));
-  const catalogue = await loadPublicSkills(fetchImpl, review.skills);
+  const catalogue = await loadPublicSkills(fetchImpl, review.skills, review.summaries);
   const index = await readFile(indexPath, 'utf8');
   const updatedIndex = replaceGeneratedSkills(index, renderSkillCards(catalogue.skills, catalogue.branch));
 

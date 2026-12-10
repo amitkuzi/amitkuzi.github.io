@@ -15,12 +15,12 @@
 <link rel="preload" href="fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/rubik-hebrew-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Amit Kuzi — software architect in Holon, Israel. Open to software engineering and architecture roles. Explore selected projects and technical work.">
+<meta name="description" content="Amit Kuzi, software architect in Holon, Israel. Browser tools you can try, their source code, 3D-print designs and Agent Skills. Open to software engineering and architecture roles.">
 <link rel="canonical" href="https://amitkuzi.github.io/">
 <meta name="author" content="Amit Kuzi">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Amit Kuzi — Software Architect">
-<meta property="og:description" content="Selected software projects, tools and Agent Skills. Holon, Israel. Building software since 1997.">
+<meta property="og:description" content="Software architect since 1997. Try OneWall and localViewer in your browser, read the source, and browse 3D-print designs and Agent Skills.">
 <meta property="og:url" content="https://amitkuzi.github.io/">
 <meta name="twitter:card" content="summary">
 
@@ -173,6 +173,7 @@ body{background:var(--ground);color:var(--fg);font-family:var(--font-body);font-
   letter-spacing:.13em;text-transform:uppercase;color:#fff;text-decoration:none;
   border-inline-end:1px solid rgba(167,176,180,.24)}
 .sameas a:last-child{border-inline-end:0}
+.sameas a+a{padding-inline-start:12px}
 .sameas a span{color:var(--fg-on-base-strong);margin-inline-end:9px}
 
 /* ---------- section furniture ---------- */
@@ -224,6 +225,8 @@ footer .wrap{padding-top:44px;padding-bottom:44px;display:flex;justify-content:s
   align-items:flex-end}
 footer .fl{font-family:var(--font-display);font-weight:800;font-size:20px;color:#fff}
 footer .fm{font-size:13px;margin-top:8px;color:var(--fg-on-base)}
+footer .fm a{color:#fff}
+.lede{font-size:15.5px;color:var(--fg2);max-width:60ch;line-height:1.6;padding:18px 0 22px}
 footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-size:12px;
   letter-spacing:.15em;text-transform:uppercase;color:var(--fg-on-base-strong);line-height:2}
 .note{font-family:var(--font-display);font-weight:600;font-size:12px;letter-spacing:.08em;
@@ -249,12 +252,13 @@ footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-s
       <h1>Amit Kuzi<span class="he" lang="he" dir="rtl">עמית קוזי</span></h1>
     </div>
     <div class="role">Software Architect</div>
-    <p class="bio">Software architect focused on modernisation, applied AI in engineering, and
-      parametric design. Open to software engineering and architecture roles. Explore selected
-      projects and technical work below.</p>
+    <p class="bio">I modernise existing software systems, apply AI to day-to-day engineering work,
+      and design parametric parts for 3D printing. Open to software engineering and architecture
+      roles. Both tools below run in your browser — try one before you read the code.</p>
     <nav class="sameas">
       <a href="https://amitkuzi.com"><span>↗</span>amitkuzi.com</a>
       <a href="https://github.com/amitkuzi"><span>↗</span>GitHub</a>
+      <a href="https://amitkuzi.com/contact/"><span>↗</span>Contact</a>
     </nav>
   </div>
 </header>
@@ -267,9 +271,9 @@ footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-s
     <article class="tool">
       <div>
         <h3>One<em>Wall</em></h3>
-        <div class="tag">Parametric vase-mode bin &amp; container customizer</div>
-        <p>A single OpenSCAD model exposed as an interactive customizer. Three controllable height
-          sections, textured wall patterns, live preview, STL export — all generated client-side.</p>
+        <div class="tag">Parametric vase-mode bin, container &amp; Gridfinity customizer</div>
+        <p>Set the size, three height sections and a wall texture, watch the preview update, then
+          download STL or 3MF. One OpenSCAD model builds the geometry, entirely in your browser — nothing to install.</p>
         <div class="stack"><span>OpenSCAD</span><span>Three.js</span><span>CSG</span><span>STL</span></div>
       </div>
       <div class="acts">
@@ -283,8 +287,8 @@ footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-s
       <div>
         <h3>local<em>Viewer</em></h3>
         <div class="tag">Local-first viewer for technical files</div>
-        <p>Markdown, YAML, CSV, STL, 3MF, STEP, OpenSCAD and images, opened straight in the browser.
-          Nothing is uploaded — every file is parsed client-side. Installable, works offline.</p>
+        <p>Open Markdown, YAML, CSV, STL, 3MF, STEP and OpenSCAD files, or images, straight in the browser.
+          Files are parsed on your machine and never uploaded. Install it once and it works offline.</p>
         <div class="stack"><span>File System Access</span><span>PWA</span><span>WebGL</span><span>Offline-first</span></div>
       </div>
       <div class="acts">
@@ -300,20 +304,20 @@ footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-s
     <div class="repos">
       <!-- source:auto:start -->
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/kuziSlicer">kuziSlicer</a></div>
-        <div class="rd">Electron desktop app for loading 3D models, slicing, previewing G-code and sending validated print jobs to supported printers on a trusted LAN. Built with TypeScript.</div>
+        <div class="rd">Desktop app (Electron) that slices 3D models, previews the G-code and sends validated print jobs to supported printers on a trusted local network. Under active development.</div>
         <div class="rm">TypeScript · <b>Pinned</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/localViewer">localViewer</a></div>
-        <div class="rd">Local-first viewer for Markdown, YAML, CSV, STL, 3MF, STEP, OpenSCAD and images. Files never leave your browser.</div>
+        <div class="rd">Source for localViewer, the file viewer in Tools above. Apache-2.0 — fork it or host your own copy.</div>
         <div class="rm">JavaScript · <b>Pinned</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/OneWall">OneWall</a></div>
-        <div class="rd">Parametric vase-mode bin, container and Gridfinity customizer that runs in the browser. Export STL, STEP and 3MF.</div>
+        <div class="rd">Source for OneWall, the bin and Gridfinity customizer in Tools above. Apache-2.0.</div>
         <div class="rm">JavaScript · <b>Pinned</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/ai-toolbox">ai-toolbox</a></div>
-        <div class="rd">AI tool catalogue, task-routing rules and an append-only outcome log for agent workflows.</div>
+        <div class="rd">Picks the right AI tool or model for each agent task from a scored catalogue, and logs every routing decision and its outcome so the choices can be audited.</div>
         <div class="rm">Python · <b>Pinned</b></div></div>
       <!-- source:auto:end -->
     </div>
-    <div class="note">Selected projects from <a href="https://github.com/amitkuzi">Amit's GitHub profile</a>, reviewed before inclusion.</div>
+    <div class="note">More on my <a href="https://github.com/amitkuzi">GitHub profile</a>. Projects are listed here only after their authorship is checked.</div>
   </section>
 
 
@@ -322,60 +326,61 @@ footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-s
     <div class="shead"><div class="idx">03</div><h2>Printed</h2><div class="count">Original designs</div></div>
     <div class="repos">
       <div class="repo"><div class="rn"><a href="https://www.printables.com/model/1900377-top-hat-for-elegoo-centauri-carbon-1-with-canvas">Top Hat for Elegoo Centauri Carbon 1 with CANVAS</a></div>
-        <div class="rd">Original PETG-CF modular top cover with mounting panels and connectors. Includes STL and 3MF files.</div>
+        <div class="rd">Modular top hat for the Elegoo Centauri Carbon with CANVAS. It keeps heat in the print chamber, so you can print engineering filaments such as PC, PA and ABS. PETG-CF, with mounting panels and connectors; STL and 3MF included.</div>
         <div class="rd"><a href="https://makerworld.com/en/models/3539119-top-hat-for-elegoo-centauri-carbon-1-with-canvas#profileId-4047634">View on MakerWorld</a></div>
-        <div class="rm">Amit Kuzi &middot; <b>Printables: CC BY 4.0</b></div></div>
+        <div class="rm">Printables + MakerWorld &middot; <b>CC BY 4.0</b></div></div>
       <div class="repo"><div class="rn"><a href="https://www.printables.com/model/1900409-poop-collector-for-elegoo-centauri-carbon-with-can">Poop Collector for Elegoo Centauri Carbon with CANVAS</a></div>
-        <div class="rd">Magnetic purge-waste collector. Includes an STL file and the original ElegooSlicer 3MF project.</div>
+        <div class="rd">A magnetic bin that catches the printer's purge waste. STL plus the original ElegooSlicer 3MF project.</div>
         <div class="rd"><a href="https://makerworld.com/en/models/3539364-canvas-poop-collector-for-elegoo-centauri-carbon">View on MakerWorld</a></div>
-        <div class="rm">Amit Kuzi &middot; <b>Printables: CC BY 4.0</b></div></div>
+        <div class="rm">Printables + MakerWorld &middot; <b>CC BY 4.0</b></div></div>
       <div class="repo"><div class="rn"><a href="https://www.printables.com/model/1785076-onewall-vase-mode-bins-gridfinity-creator-parametr">OneWall - Vase-Mode Bins + Gridfinity Creator</a></div>
-        <div class="rd">Parametric vase-mode bins and containers generated with OneWall. Adjust dimensions and wall textures, then export a printable model.</div>
+        <div class="rd">Vase-mode bins and containers made with OneWall. Set your own size and wall texture, then export the model.</div>
         <div class="rd"><a href="https://makerworld.com/en/models/2948815-onewall-vase-mode-bin-container-customizer">View on MakerWorld</a> &middot; <a href="https://amitkuzi.github.io/OneWall/">Open OneWall</a></div>
-        <div class="rm">Original design &middot; <b>Amit Kuzi</b></div></div>
+        <div class="rm">MakerWorld &middot; <b>CC BY-NC 4.0</b></div></div>
       <div class="repo"><div class="rn"><a href="https://makerworld.com/en/models/2611095-vacuum-valve-for-bag-or-container">Vacuum Valve for Bag or Container</a></div>
         <div class="rd">A printable one-way valve for pulling air out of a storage bag or container.</div>
-        <div class="rm">MakerWorld &middot; Original design &middot; <b>Amit Kuzi</b></div></div>
+        <div class="rm">MakerWorld &middot; <b>CC BY-NC 4.0</b></div></div>
       <div class="repo"><div class="rn"><a href="https://makerworld.com/en/models/2584800-helmet-donut-tpu-edition">Helmet Donut (TPU Edition)</a></div>
-        <div class="rd">A TPU ring that keeps a helmet off the floor and off its shell.</div>
-        <div class="rm">MakerWorld &middot; Original design &middot; <b>Amit Kuzi</b></div></div>
+        <div class="rd">A flexible TPU ring the helmet sits in, so its shell never touches the floor.</div>
+        <div class="rm">MakerWorld &middot; <b>CC BY-NC 4.0</b></div></div>
       <div class="repo"><div class="rn"><a href="https://makerworld.com/en/models/2568791-sleek-under-desk-headphone-hanger">Sleek Under-Desk Headphone Hanger</a></div>
         <div class="rd">A low-profile hanger that mounts under a desk edge and keeps headphones off the work surface.</div>
-        <div class="rm">MakerWorld &middot; Original design &middot; <b>Amit Kuzi</b></div></div>
+        <div class="rm">MakerWorld &middot; <b>CC BY-NC 4.0</b></div></div>
       <div class="repo"><div class="rn"><a href="https://makerworld.com/en/models/2494091-pour-over-coffee-glass-stabilizer-ring">Pour-Over Coffee Glass Stabilizer Ring</a></div>
         <div class="rd">A ring that steadies a pour-over cone on a glass carafe.</div>
-        <div class="rm">MakerWorld &middot; Original design &middot; <b>Amit Kuzi</b></div></div>
+        <div class="rm">MakerWorld &middot; <b>CC BY-NC 4.0</b></div></div>
     </div>
   </section>
 
   <section id="skills">
-    <div class="shead"><div class="idx">04</div><h2>Skills</h2><div class="count">Agent Skills — for Claude and compatible platforms</div></div>
+    <div class="shead"><div class="idx">04</div><h2>Skills</h2><div class="count">For Claude Code and compatible agents</div></div>
+    <p class="lede">Instruction packs that teach an AI agent one job — reviewing C# code, writing a Hebrew report, preparing a model for print.</p>
     <div class="repos">
       <!-- skills:auto:start -->
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/csharp-standards">csharp-standards</a></div>
-        <div class="rd">Team coding standards for .NET/C# work — the Manager/Engine/Accessor three-layer architecture, immutable records and DTOs, async and CancellationToken rules, structured logging, testing requirements, and the counter-model review workflow. Use this skill for ANY task that writes, refactors, reviews, or plans C#/.NET code, adds a service or interface, touches data access, or produces a test plan — even when the user does not mention standards, architecture, or conventions explicitly.</div>
+        <div class="rd">My .NET/C# team standards as an agent skill: Manager/Engine/Accessor layering, immutable records, async and CancellationToken rules, structured logging, test requirements and a second-model review.</div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/adhd-hebrew">hebrew-adhd</a></div>
-        <div class="rd">Ultra-concise, BLUF-first, scannable Hebrew responses optimized for an ADHD reader. Use for conversational answers, explanations, summaries, comparisons, and recommendations. Also decodes text typed in the wrong Hebrew/English keyboard layout. Do NOT use for code output, formal deliverables written to inbox/, or long-form documents.</div>
+        <div class="rd">Makes an agent answer in short, scannable Hebrew with the bottom line first, for readers with ADHD. It also fixes text typed in the wrong Hebrew/English keyboard layout.</div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/refactor">refactor</a></div>
-        <div class="rd">Behavior-preserving refactoring that makes code simple, human, readable, debuggable and maintainable — Clean Code and SOLID (Uncle Bob) applied to every function, public/main/interface functions turned into story-like orchestration functions built from small well-named calls, pure &quot;engine&quot; logic separated from &quot;accessor&quot; I/O (DB, storage, network, screen rendering), and repeated code unified into small helpers. Use whenever the user asks to refactor, clean up, simplify, humanize, untangle, &quot;make readable/maintainable&quot;, split a long function, remove duplication, or review code for clean-code/SOLID — in any language — even if they don&#39;t name this skill.</div>
+        <div class="rd">Behaviour-preserving refactoring in any language: long functions become short, well-named steps, pure logic is split from I/O, and duplicated code becomes small helpers. Based on Clean Code and SOLID.</div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/report">report</a></div>
-        <div class="rd">Produce a structured Hebrew report — status, research, comparison/decision, post-mortem, or periodic summary — gathered from connected tools and the web, delivered as a Markdown document in inbox/. Use whenever the user asks for a דוח / report / סקירה / סיכום מצב, or invokes /report by name. A short factual question is not a report; answer it directly instead.</div>
+        <div class="rd">Gathers information from connected tools and the web and writes a structured Hebrew report — status, research, comparison, post-mortem or periodic summary — as a Markdown document.</div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/slant3d">slant3d</a></div>
-        <div class="rd">Review and adapt STEP/STP, STL, and 3MF models for repeatable FDM production using FreeCAD and Blender. Use when a CAD model must be assessed, redesigned, repaired, oriented, or prepared for reliable batch printing.</div>
+        <div class="rd">Prepares STEP, STL and 3MF models for repeatable FDM batch printing: assess, repair, redesign and orient them with FreeCAD and Blender.</div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/stage-gate">stage-gate</a></div>
-        <div class="rd">Mandatory end-of-stage checkpoint for any multi-stage development mission. Runs a behavior-preserving refactor pass (the `refactor` skill) on the stage&#39;s code, then an independent adversarial review AND a usability/main-use-case pass, scores 0-100, fixes and re-tests in a loop until the score clears 90 with no blocker/critical, logs every iteration, then runs a live demo and stops for the human&#39;s explicit approval before the next stage starts. Use automatically at the end of every development stage/milestone — do not wait to be asked.</div>
+        <div class="rd">A checkpoint at the end of each development stage: refactor, adversarial review and a usability check, scored 0–100 and repeated until it clears 90, then a live demo and human sign-off before the next stage.</div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/visual-manual">visual-manual</a></div>
-        <div class="rd">Create branded visual LEGO/IKEA-style manuals for instructions, installation, assembly, and how-to procedures (הוראות, תהליך התקנה, הרכבה, מדריך), delivering HTML and PDF in Hebrew and English by default. Applies to physical builds and software setup, not requests to edit agent/system instructions.</div>
+        <div class="rd">Writes LEGO/IKEA-style picture manuals for assembly, installation and setup — physical builds or software — as HTML and PDF, in Hebrew and English.</div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <!-- skills:auto:end -->
     </div>
-    <div class="note">Selected skills by Amit Kuzi. Each entry is reviewed for authorship before inclusion.</div>
+    <div class="note">All source is on GitHub at <a href="https://github.com/amitkuzi/skills">amitkuzi/skills</a>. Only skills I wrote are listed; third-party skills in that repository are left out.</div>
   </section>
 
 </main>
@@ -385,10 +390,10 @@ footer .fr{text-align:end;font-family:var(--font-display);font-weight:600;font-s
   <div class="wrap">
     <div>
       <div class="fl">amitkuzi.github.io</div>
-      <div class="fm">Selected software projects, tools and Agent Skills. More about me at amitkuzi.com.</div>
+      <div class="fm">Tools, source code, 3D-print designs and Agent Skills. For work enquiries, background and case studies: <a href="https://amitkuzi.com">amitkuzi.com</a>.</div>
     </div>
     <div class="fr">
-      Amit Kuzi<br>Holon · Israel<br>Since 1997<br><span id="release">Version 1.1.4 &middot; 2026-12-04</span>
+      Amit Kuzi<br>Holon · Israel<br>Since 1997<br><span id="release">Version 1.1.5 &middot; 2026-12-10</span>
     </div>
   </div>
 </footer>

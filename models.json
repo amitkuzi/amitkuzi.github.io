@@ -1,12 +1,12 @@
 {
   "_note": "Only designs with verified authorship are included. Review origin before adding a listing.",
-  "updated": "2026-11-06",
+  "updated": "2026-12-10",
   "profiles": [],
   "models": [
     {
       "id": "centauri-canvas-top-hat",
       "title": "Top Hat for Elegoo Centauri Carbon 1 with CANVAS",
-      "summary": "Original PETG-CF modular top cover with mounting panels and connectors. Includes STL and 3MF files.",
+      "summary": "Modular top hat for the Elegoo Centauri Carbon with CANVAS. It keeps heat in the print chamber, so you can print engineering filaments such as PC, PA and ABS. PETG-CF, with mounting panels and connectors; STL and 3MF included.",
       "links": [
         {
           "platform": "Printables",
@@ -29,7 +29,7 @@
     {
       "id": "centauri-canvas-poop-collector",
       "title": "Poop Collector for Elegoo Centauri Carbon with CANVAS",
-      "summary": "Magnetic purge-waste collector. Includes an STL file and the original ElegooSlicer 3MF project.",
+      "summary": "A magnetic bin that catches the printer's purge waste. STL plus the original ElegooSlicer 3MF project.",
       "links": [
         {
           "platform": "Printables",
@@ -52,7 +52,7 @@
     {
       "id": "onewall-bins",
       "title": "OneWall - Vase-Mode Bins + Gridfinity Creator",
-      "summary": "Parametric vase-mode bins and containers generated with OneWall. Adjust dimensions and wall textures, then export a printable model.",
+      "summary": "Vase-mode bins and containers made with OneWall. Set your own size and wall texture, then export the model.",
       "tool": "onewall",
       "links": [
         {
@@ -71,7 +71,9 @@
         "source": "https://github.com/amitkuzi/OneWall",
         "licenseNote": "Repository code is Apache-2.0; README specifies CC BY 4.0 for generated models. Current platform license fields were not freshly confirmed, so the card does not assert a platform license.",
         "listingNote": "Exact listing URLs retained from the previous portfolio catalogue; restoration is based on documentary authorship evidence.",
-        "userConfirmation": "Amit Kuzi explicitly confirmed on 2026-11-06 that all five earlier designs are his original work and authorized restoration."
+        "userConfirmation": "Amit Kuzi explicitly confirmed on 2026-11-06 that all five earlier designs are his original work and authorized restoration.",
+        "makerWorldLicense": "CC BY-NC 4.0",
+        "makerWorldLicenseConfirmed": "Amit Kuzi confirmed on 2026-12-10 that his MakerWorld designs use CC BY-NC 4.0."
       }
     },
     {
@@ -89,13 +91,15 @@
         "verifiedOn": "2026-11-06",
         "author": "Amit Kuzi",
         "evidence": "Amit Kuzi explicitly confirmed that all five earlier designs are his original work and authorized restoration.",
-        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted."
+        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted.",
+        "makerWorldLicense": "CC BY-NC 4.0",
+        "makerWorldLicenseConfirmed": "Amit Kuzi confirmed on 2026-12-10 that his MakerWorld designs use CC BY-NC 4.0."
       }
     },
     {
       "id": "helmet-donut",
       "title": "Helmet Donut (TPU Edition)",
-      "summary": "A TPU ring that keeps a helmet off the floor and off its shell.",
+      "summary": "A flexible TPU ring the helmet sits in, so its shell never touches the floor.",
       "tool": null,
       "links": [
         {
@@ -107,7 +111,9 @@
         "verifiedOn": "2026-11-06",
         "author": "Amit Kuzi",
         "evidence": "Amit Kuzi explicitly confirmed that all five earlier designs are his original work and authorized restoration.",
-        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted."
+        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted.",
+        "makerWorldLicense": "CC BY-NC 4.0",
+        "makerWorldLicenseConfirmed": "Amit Kuzi confirmed on 2026-12-10 that his MakerWorld designs use CC BY-NC 4.0."
       }
     },
     {
@@ -125,7 +131,9 @@
         "verifiedOn": "2026-11-06",
         "author": "Amit Kuzi",
         "evidence": "Amit Kuzi explicitly confirmed that all five earlier designs are his original work and authorized restoration.",
-        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted."
+        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted.",
+        "makerWorldLicense": "CC BY-NC 4.0",
+        "makerWorldLicenseConfirmed": "Amit Kuzi confirmed on 2026-12-10 that his MakerWorld designs use CC BY-NC 4.0."
       }
     },
     {
@@ -143,7 +151,9 @@
         "verifiedOn": "2026-11-06",
         "author": "Amit Kuzi",
         "evidence": "Amit Kuzi explicitly confirmed that all five earlier designs are his original work and authorized restoration.",
-        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted."
+        "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted.",
+        "makerWorldLicense": "CC BY-NC 4.0",
+        "makerWorldLicenseConfirmed": "Amit Kuzi confirmed on 2026-12-10 that his MakerWorld designs use CC BY-NC 4.0."
       }
     }
   ]

@@ -54,6 +54,18 @@ test('renderSkillCards escapes remote content', () => {
   assert.match(html, /<b>&lt;branch&gt;<\/b>/);
 });
 
+test('renderSkillCards prefers a reviewed summary over the agent-facing description', () => {
+  const html = renderSkillCards([{
+    name: 'demo',
+    description: 'Use this skill for ANY task',
+    summary: 'Human summary & more',
+    repo: 'https://example.com/demo'
+  }], 'main');
+
+  assert.match(html, /Human summary &amp; more/);
+  assert.doesNotMatch(html, /Use this skill for ANY task/);
+});
+
 test('replaceGeneratedSkills replaces only the marked region', () => {
   const original = `before ${'<!-- skills:auto:start -->'}\nold\n${'<!-- skills:auto:end -->'} after`;
   const updated = replaceGeneratedSkills(original, 'new');

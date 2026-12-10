@@ -10,5 +10,15 @@
     "slant3d",
     "stage-gate",
     "visual-manual"
-  ]
+  ],
+  "summaries": {
+    "adhd-hebrew": "Makes an agent answer in short, scannable Hebrew with the bottom line first, for readers with ADHD. It also fixes text typed in the wrong Hebrew/English keyboard layout.",
+    "csharp-standards": "My .NET/C# team standards as an agent skill: Manager/Engine/Accessor layering, immutable records, async and CancellationToken rules, structured logging, test requirements and a second-model review.",
+    "refactor": "Behaviour-preserving refactoring in any language: long functions become short, well-named steps, pure logic is split from I/O, and duplicated code becomes small helpers. Based on Clean Code and SOLID.",
+    "report": "Gathers information from connected tools and the web and writes a structured Hebrew report — status, research, comparison, post-mortem or periodic summary — as a Markdown document.",
+    "slant3d": "Prepares STEP, STL and 3MF models for repeatable FDM batch printing: assess, repair, redesign and orient them with FreeCAD and Blender.",
+    "stage-gate": "A checkpoint at the end of each development stage: refactor, adversarial review and a usability check, scored 0–100 and repeated until it clears 90, then a live demo and human sign-off before the next stage.",
+    "visual-manual": "Writes LEGO/IKEA-style picture manuals for assembly, installation and setup — physical builds or software — as HTML and PDF, in Hebrew and English."
+  },
+  "summariesNote": "Human-facing card text. The SKILL.md description stays agent-facing because agents use it to trigger the skill; the sync prefers a summary when one is present."
 }

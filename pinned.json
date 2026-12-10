@@ -4,7 +4,7 @@
     {
       "nameWithOwner": "amitkuzi/kuziSlicer",
       "name": "kuziSlicer",
-      "description": "Electron desktop app for loading 3D models, slicing, previewing G-code and sending validated print jobs to supported printers on a trusted LAN. Built with TypeScript.",
+      "description": "Desktop app (Electron) that slices 3D models, previews the G-code and sends validated print jobs to supported printers on a trusted local network. Under active development.",
       "repo": "https://github.com/amitkuzi/kuziSlicer",
       "language": "TypeScript",
       "isFork": false
@@ -12,7 +12,7 @@
     {
       "nameWithOwner": "amitkuzi/localViewer",
       "name": "localViewer",
-      "description": "Local-first viewer for Markdown, YAML, CSV, STL, 3MF, STEP, OpenSCAD and images. Files never leave your browser.",
+      "description": "Source for localViewer, the file viewer in Tools above. Apache-2.0 — fork it or host your own copy.",
       "repo": "https://github.com/amitkuzi/localViewer",
       "language": "JavaScript",
       "isFork": false
@@ -20,7 +20,7 @@
     {
       "nameWithOwner": "amitkuzi/OneWall",
       "name": "OneWall",
-      "description": "Parametric vase-mode bin, container and Gridfinity customizer that runs in the browser. Export STL, STEP and 3MF.",
+      "description": "Source for OneWall, the bin and Gridfinity customizer in Tools above. Apache-2.0.",
       "repo": "https://github.com/amitkuzi/OneWall",
       "language": "JavaScript",
       "isFork": false
@@ -28,7 +28,7 @@
     {
       "nameWithOwner": "amitkuzi/ai-toolbox",
       "name": "ai-toolbox",
-      "description": "AI tool catalogue, task-routing rules and an append-only outcome log for agent workflows.",
+      "description": "Picks the right AI tool or model for each agent task from a scored catalogue, and logs every routing decision and its outcome so the choices can be audited.",
       "repo": "https://github.com/amitkuzi/ai-toolbox",
       "language": "Python",
       "isFork": false
