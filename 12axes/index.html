@@ -11,18 +11,33 @@
 <link rel="canonical" href="https://amitkuzi.github.io/12axes/">
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <title>12 צירים | שאלון עמדות בעברית</title>
 <style>
 :root{font-family:Arial,sans-serif;color:#172b36;background:#f4f7f5;line-height:1.65;--accent:#155e63;--border:#d3dfe0}
 *{box-sizing:border-box}body{margin:0}main{max-width:780px;margin:auto;padding:24px 18px 52px}header{display:flex;justify-content:space-between;gap:12px;align-items:center;margin:0 0 32px;color:#465960;font-size:.85rem}.brand{font-weight:800;letter-spacing:.02em;color:var(--accent)}.panel{background:white;border:1px solid var(--border);border-radius:20px;padding:clamp(18px,5vw,44px);box-shadow:0 12px 40px #172b3609}h1{font-size:clamp(2.1rem,6vw,3.4rem);line-height:1.1;margin:12px 0 24px}h2{line-height:1.4;font-size:clamp(1.25rem,4vw,1.85rem)}p{margin:0 0 16px}.eyebrow{font-size:.85rem;color:var(--accent);font-weight:bold}.small{font-size:.88rem;color:#465960}.features{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0}.features span{border:1px solid var(--border);padding:6px 12px;border-radius:99px;font-size:.87rem}.buttons{display:grid;gap:10px}button{font:inherit;font-weight:700;background:#fff;color:#18343a;border:1px solid #9db4b5;border-radius:10px;min-height:52px;padding:12px 18px;cursor:pointer}button:hover{background:#e8f1ef}button:focus-visible,a:focus-visible{outline:3px solid #b45f09;outline-offset:3px}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button.primary:hover{background:#114e52}button:disabled{opacity:.45;cursor:not-allowed}.nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.nav button{flex:1}.progress{height:9px;background:#e5eceb;border-radius:10px;overflow:hidden;margin:12px 0 24px}.progress span{height:100%;display:block;background:var(--accent);transition:width .15s}.status{display:flex;justify-content:space-between;color:#465960;font-size:.9rem}.result{padding:15px 0;border-bottom:1px solid #dce5e3}.result h3{font-size:1.05rem;margin:0 0 8px}.labels{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}.labels span{flex:1}.labels span:last-child{text-align:left}.track{display:flex;direction:rtl;height:14px;border-radius:8px;background:#bdc8cb;overflow:hidden;margin:7px 0}.track span{background:#216f73;height:100%}.result-note{color:#465960;font-size:.85rem;margin-top:16px}.source{font-size:.8rem;color:#465960;margin-top:24px;overflow-wrap:anywhere}a{color:#155e63}pre{white-space:pre-wrap;direction:ltr;text-align:left;font-size:.72rem}details{margin-top:12px}summary{cursor:pointer}[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Results: local vector card, accessible breakdown and responsive actions. */
+#results{padding:clamp(12px,3vw,24px);background:#f9fbfa}
+#resultTitle{position:absolute;clip:rect(0,0,0,0);clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+#resultList{max-width:650px;margin:0 auto;background:#102b38;border-radius:20px;overflow:hidden;box-shadow:0 14px 35px #102b3824}
+#resultList svg{width:100%;height:auto;display:block}
+#results .nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}
+#results .result-note{margin:20px 0 12px}
+#results details{border:1px solid var(--border);border-radius:12px;padding:12px 16px;background:white}
+#results details summary{font-weight:700;color:var(--accent)}
+#resultDetails p{font-size:.9rem;margin:8px 0}
+#resultDetails p+p{border-top:1px solid #dce5e3;padding-top:8px}
+#results #shareStatus{margin-top:12px;overflow-wrap:anywhere}
+@media(max-width:380px){#results .nav{grid-template-columns:1fr}main{padding-inline:10px}}
+
 </style>
 </head>
-<body><main><header><span class="brand">12 צירים</span><span>גרסה עברית עצמאית · v1.0</span></header>
+<body><main><header><span class="brand">12 צירים</span><span>גרסה עברית עצמאית · v1.1</span></header>
 <section id="intro" class="panel"><p class="eyebrow">מפה אישית של עמדות</p><h1>העמדות שלך הן יותר מימין או שמאל.</h1><p>בחן את העמדות שלך ב-12 ממדים נפרדים של ממשל, כלכלה, חברה ויחסים בינלאומיים. בכל שאלה בחר את מידת ההסכמה שלך.</p><div class="features"><span>48 שאלות</span><span>ללא הרשמה</span><span>חישוב בדפדפן</span></div><p class="small">זהו שאלון להיכרות עצמית ולדיון, לא מחקר מדעי מאומת ולא המלצת הצבעה. הוא אינו משייך אותך למפלגה או לאישיות פוליטית.</p><button class="primary" id="start">התחלת השאלון</button></section>
 <section id="quiz" class="panel" hidden><div class="status"><span id="counter"></span><span id="percent"></span></div><div class="progress" role="progressbar" aria-label="התקדמות בשאלון" aria-valuemin="0" aria-valuemax="48" aria-valuenow="0"><span id="bar"></span></div><h2 id="question" tabindex="-1"></h2><div class="buttons" id="choices"><button data-value="2">מסכים/ה מאוד</button><button data-value="1">מסכים/ה</button><button data-value="0">ניטרלי/ת או ללא עמדה</button><button data-value="-1">לא מסכים/ה</button><button data-value="-2">כלל לא מסכים/ה</button></div><div class="nav"><button id="back">לשאלה הקודמת</button><button id="restartQuiz">התחלה מחדש</button></div></section>
-<section id="results" class="panel" hidden><p class="eyebrow">התוצאות שלך</p><h2 tabindex="-1" id="resultTitle">המפה האישית שלך ב-12 צירים</h2><p class="small">כל ציר מוצג בנפרד. האחוזים מציינים את הנטייה היחסית בין שני הקצוות לפי תשובותיך; הם אינם הסתברות או מידת דיוק.</p><div id="resultList"></div><p class="result-note">50% בכל צד פירושם איזון בשאלון זה. יש שאלות מעטות בכל ציר ולכן אין להסיק מהציון מסקנות חד-משמעיות.</p><div class="nav"><button id="restart">התחלה מחדש</button><button id="share" class="primary">שיתוף קישור לשאלון</button></div><p id="shareStatus" role="status" class="small"></p></section>
-<footer class="source"><p>פרטיות: יישום זה אינו שולח, שומר או מפרסם תשובות וציונים; הם נשארים בזיכרון הדפדפן עד לרענון או סגירת הדף. ייתכן שלשירות האחסון יש לוגי גישה טכניים רגילים. פעולת השיתוף משתפת את כתובת השאלון בלבד, ללא ציונים.</p><p>עיבוד עצמאי של 48 הצהרות ממאגר השאלות של <a href="https://github.com/politicaltests/politicaltests.github.io/tree/main/12axes">politicaltests/12axes</a> ברישיון MIT. תרגום עברי, ממשק וצורת הניקוד בגרסה זו הותאמו מחדש. אינו האתר 12axes.vercel.app ואינו מציג התאמות למדינות, אישים או אידאולוגיות.</p><details><summary>רישיון המקור (MIT)</summary><pre>MIT License
+<section id="results" class="panel" hidden><h2 tabindex="-1" id="resultTitle">המפה האישית שלך</h2><div id="resultList"></div><div class="nav"><button id="downloadCard" class="primary" disabled>הורדת כרטיס PNG</button><button id="shareCard" disabled>שיתוף התמונה</button><button id="share">שיתוף קישור לשאלון</button><button id="restart">התחלה מחדש</button></div><p id="shareStatus" role="status" class="small"></p><p class="result-note">הכותרת נקבעת לפי שני מדדים: נטייה לשוק חופשי מול כלכלה ציבורית (ממוצע צירי חלוקת המשאבים וניהול הכלכלה), וחירות אישית מול סדר וביטחון. בכל מדד 0–40% הוא צד אחד, 41–59% הוא מרכז, ו־60–100% הוא הצד האחר. זו כותרת תיאורית לפי כללים קבועים, ולא סיווג מדעי של אידאולוגיה.</p><details><summary>פירוט נגיש של 12 הצירים והמדדים</summary><div id="resultDetails"></div></details><p class="small" style="margin-top:14px">הכרטיס מכיל את תוצאותיך האישיות. ההורדה והשיתוף מתבצעים רק לפי בחירתך; שיתוף הקישור אינו כולל ציונים.</p></section>
+<footer class="source"><p>פרטיות: יישום זה אינו שולח, שומר או מפרסם תשובות וציונים; הם נשארים בזיכרון הדפדפן עד לרענון או סגירת הדף. ייתכן שלשירות האחסון יש לוגי גישה טכניים רגילים. ניתן לשתף קישור ללא ציונים, או להוריד ולשתף מרצון תמונה הכוללת את הציונים. יצירת התמונה מתבצעת בדפדפן.</p><p>עיבוד עצמאי של 48 הצהרות ממאגר השאלות של <a href="https://github.com/politicaltests/politicaltests.github.io/tree/main/12axes">politicaltests/12axes</a> ברישיון MIT. תרגום עברי, ממשק וצורת הניקוד בגרסה זו הותאמו מחדש. אינו האתר 12axes.vercel.app ואינו מציג התאמות למדינות או לאישים. הכותרת מבוססת על כללים תיאוריים של שני מדדים, לא על מאגר אידאולוגיות.</p><details><summary>רישיון המקור (MIT)</summary><pre>MIT License
 
 Copyright (c) 2020 8values (SapplyValues)
 
@@ -60,9 +75,103 @@ let order=[],answers=Object.create(null),pos=0;
 const $=id=>document.getElementById(id);
 function screen(id){for(const name of ["intro","quiz","results"])$(name).hidden=name!==id}
 function shuffle(list){const a=list.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function start(){order=shuffle(QUESTIONS);answers=Object.create(null);pos=0;$("resultList").replaceChildren();$("shareStatus").textContent="";screen("quiz");render()}
+function start(){order=shuffle(QUESTIONS);answers=Object.create(null);pos=0;clearCard();$("resultList").replaceChildren();$("shareStatus").textContent="";screen("quiz");render()}
 function render(){const q=order[pos];$("counter").textContent="שאלה "+(pos+1)+" מתוך "+order.length;$("percent").textContent=Math.round(pos/order.length*100)+"%";$("bar").style.width=(pos/order.length*100)+"%";$("bar").parentElement.setAttribute("aria-valuenow",String(pos));$("question").textContent=q.t;$("back").disabled=pos===0;for(const b of $("choices").querySelectorAll("button")){b.setAttribute("aria-pressed",String(answers[q.id]===Number(b.dataset.value)))}$("question").focus()}
-function showResults(){const scores=score(QUESTIONS,answers,AXES.length);const list=$("resultList");list.replaceChildren();AXES.forEach(([name,a,b],i)=>{const n=scores[i];const row=document.createElement("div");row.className="result";const title=document.createElement("h3");title.textContent=name;const labels=document.createElement("div");labels.className="labels";const left=document.createElement("span");left.textContent=a+" "+n+"%";const right=document.createElement("span");right.textContent=b+" "+(100-n)+"%";labels.append(left,right);const track=document.createElement("div");track.className="track";track.setAttribute("aria-hidden","true");const fill=document.createElement("span");fill.style.width=n+"%";track.append(fill);row.append(title,labels,track);list.append(row)});screen("results");$("resultTitle").focus()}
+
+function classify(s){
+  if(!Array.isArray(s)||s.length!==12||s.some(v=>!Number.isInteger(v)||v<0||v>100))throw Error("Invalid score vector");
+  const market=Math.round((200-s[5]-s[9])/2),liberty=100-s[4];
+  const band=v=>v<=40?0:v>=60?2:1;
+  const titles=[
+    ["כלכלה ציבורית וסדר ציבורי","סדר ציבורי במרכז","שוק חופשי וסדר ציבורי"],
+    ["כלכלה ציבורית ורגולציה","מרכז כלכלי־אזרחי","ליברליזם כלכלי"],
+    ["כלכלה ציבורית וחירות אזרחית","ליברליזם אזרחי","ליברליזם אזרחי וכלכלי"]
+  ];
+  return {title:titles[band(liberty)][band(market)],market,liberty};
+}
+function renderCard(s,axes){
+  const {title,market,liberty}=classify(s);
+  const esc=v=>String(v).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  const bg="#102B38",panel="#173B4A",ink="#F4F7F3",muted="#BED1D5",teal="#65E5C4",gold="#F5C477",track="#2B5360";
+  const rect=(x,y,w,h,r,fill,extra="")=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" ${extra}/>`;
+  const line=(x1,y1,x2,y2,color,width=1,extra="")=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${color}" stroke-width="${width}" ${extra}/>`;
+  const tx=(x,y,t,size=32,color=ink,weight=400,anchor="start",dir="rtl")=>`<text x="${x}" y="${y}" fill="${color}" font-size="${size}" font-weight="${weight}" text-anchor="${anchor}" direction="${dir}" unicode-bidi="embed">${esc(t)}</text>`;
+  const num=(x,y,t,size=32,color=ink,weight=700,anchor="middle")=>tx(x,y,t,size,color,weight,anchor,"ltr");
+  const strongest=s.map((v,i)=>({i,delta:Math.abs(v-50),label:v>=50?axes[i][1]:axes[i][2],value:Math.max(v,100-v)})).filter(v=>v.delta>=10).sort((a,b)=>b.delta-a.delta||a.i-b.i).slice(0,3);
+  const titleSize=title.length>27?53:61;
+  let g=`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="cardSvgTitle cardSvgDesc" font-family="Arial, 'Noto Sans Hebrew', sans-serif"><title id="cardSvgTitle">${esc(title)}</title><desc id="cardSvgDesc">${esc(axes.map(([n,a,b],i)=>n+": "+a+" "+s[i]+"%, "+b+" "+(100-s[i])+"%").join("; "))}</desc>`;
+  g+=rect(0,0,1080,1920,0,bg)+rect(52,42,12,88,6,teal)+tx(1028,83,"12 צירים",40,ink,800)+tx(1028,127,"מפת העמדות שלי",30,muted,500)+num(84,80,"12 / 12",27,muted,700,"start");
+  g+=tx(1028,209,title,titleSize,ink,800)+tx(1028,259,"כותרת לפי מדד הכלכלה ומדד החירות האזרחית",29,muted);
+  g+=rect(52,302,466,389,28,panel)+rect(536,302,492,389,28,panel);
+  g+=tx(488,350,"מצפן כלכלי־אזרחי",33,ink,700)+tx(285,392,"סדר וביטחון",26,muted,400,"middle");
+  const mx=116,my=409,mw=338,mh=217;
+  g+=rect(mx,my,mw/2,mh/2,0,"#B8797D")+rect(mx+mw/2,my,mw/2,mh/2,0,"#6489A4")+rect(mx,my+mh/2,mw/2,mh/2,0,"#468F87")+rect(mx+mw/2,my+mh/2,mw/2,mh/2,0,"#C2A15F");
+  for(let i=1;i<10;i++){g+=line(mx+i*mw/10,my,mx+i*mw/10,my+mh,"#102B38",1,'opacity=".26"');g+=line(mx,my+i*mh/10,mx+mw,my+i*mh/10,"#102B38",1,'opacity=".26"')}
+  g+=line(mx+mw/2,my,mx+mw/2,my+mh,bg,2)+line(mx,my+mh/2,mx+mw,my+mh/2,bg,2);
+  const px=mx+market*mw/100,py=my+liberty*mh/100;
+  g+=`<circle cx="${px}" cy="${py}" r="15" fill="${ink}" stroke="${bg}" stroke-width="6"/><circle cx="${px}" cy="${py}" r="5" fill="${bg}"/>`;
+  g+=tx(285,659,"חירות אישית",26,muted,400,"middle")+tx(104,642,"ציבורית",21,muted,400,"middle")+tx(468,642,"שוק",21,muted,400,"middle");
+  g+=tx(998,350,"נטיות בולטות",33,ink,700);
+  if(!strongest.length){g+=tx(998,428,"אין נטיות מעל סף 60%",31,muted,600)}
+  strongest.forEach((v,j)=>{const yy=408+j*76;const col=s[v.i]>=50?teal:gold;g+=tx(998,yy+12,v.label,v.label.length>21?26:32,ink,700)+num(570,yy+12,v.value+"%",33,col,800,"start")+rect(570,yy+24,428,9,4,track)+rect(570,yy+24,428*v.value/100,9,4,col)});
+  g+=line(570,646,998,646,track,2)+tx(998,676,"שלוש הנטיות הרחוקות ביותר מהמרכז",22,muted);
+  g+=rect(52,713,976,1097,28,panel)+tx(994,768,"כל 12 הצירים",40,ink,800)+tx(994,805,"50% = מרכז הציר  |  כל ציר מחושב בנפרד",26,muted);
+  s.forEach((n,i)=>{
+    const [name,a,b]=axes[i],y=832+i*79,bw=900,x=90,leftW=bw*(100-n)/100;
+    if(i>0)g+=line(x,y-8,x+bw,y-8,track,1);
+    g+=tx(540,y+18,name,25,muted,700,"middle");
+    g+=tx(x+bw,y+48,a+" · "+n+"%",30,teal,700)+tx(x,y+48,b+" · "+(100-n)+"%",30,gold,700,"end");
+    g+=rect(x,y+57,bw,12,6,track);
+    if(leftW>0)g+=rect(x,y+57,leftW,12,6,gold);
+    if(leftW<bw)g+=rect(x+leftW,y+57,bw-leftW,12,6,teal);
+    g+=line(x+bw/2,y+53,x+bw/2,y+73,bg,3);
+  });
+  g+=tx(1028,1853,"שאלון להיכרות עצמית · לא אבחון מדעי",26,muted,500)+num(52,1890,"amitkuzi.github.io/12axes/",28,ink,700,"start")+tx(1028,1890,"ללא הרשמה · חישוב מקומי",26,muted);
+  return g+"</svg>";
+}
+let pngBlob=null,cardVersion=0;
+function cardToPng(svg){
+  return new Promise((resolve,reject)=>{
+    const url=URL.createObjectURL(new Blob([svg],{type:"image/svg+xml;charset=utf-8"}));
+    const img=new Image();
+    img.onload=()=>{try{const canvas=document.createElement("canvas");canvas.width=1080;canvas.height=1920;const ctx=canvas.getContext("2d");if(!ctx)throw Error("No canvas");ctx.drawImage(img,0,0);canvas.toBlob(b=>b?resolve(b):reject(Error("PNG unavailable")),"image/png")}catch(e){reject(e)}finally{URL.revokeObjectURL(url)}};
+    img.onerror=()=>{URL.revokeObjectURL(url);reject(Error("SVG rendering failed"))};
+    img.src=url;
+  });
+}
+function clearCard(){
+  cardVersion++;pngBlob=null;
+  $("downloadCard").disabled=true;$("shareCard").disabled=true;
+  $("resultDetails").replaceChildren();
+}
+function showResults(){
+  const s=score(QUESTIONS,answers,AXES.length),c=classify(s);
+  clearCard();
+  const svg=renderCard(s,AXES),version=cardVersion;
+  $("resultTitle").textContent=c.title;
+  $("resultList").innerHTML=svg;
+  const detail=$("resultDetails");
+  for(const text of [c.title,"מדד שוק חופשי: "+c.market+"%. מדד חירות אישית: "+c.liberty+"%.",...AXES.map(([name,a,b],i)=>name+": "+a+" "+s[i]+"% · "+b+" "+(100-s[i])+"%")]){
+    const p=document.createElement("p");p.textContent=text;detail.append(p)
+  }
+  screen("results");$("resultTitle").focus({preventScroll:true});window.scrollTo({top:0,behavior:"instant"});
+  cardToPng(svg).then(blob=>{if(version!==cardVersion)return;pngBlob=blob;$("downloadCard").disabled=false;$("shareCard").disabled=false}).catch(()=>{if(version===cardVersion)$("shareStatus").textContent="לא ניתן היה להכין PNG בדפדפן זה. אפשר לצלם את הכרטיס או לשתף קישור."});
+}
+function downloadCard(){
+  if(!pngBlob)return;
+  const url=URL.createObjectURL(pngBlob),a=document.createElement("a");
+  a.href=url;a.download="12axes-he-result.png";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);
+}
+$("downloadCard").addEventListener("click",downloadCard);
+$("shareCard").addEventListener("click",async()=>{
+  if(!pngBlob)return;
+  const file=new File([pngBlob],"12axes-he-result.png",{type:"image/png"});
+  try{
+    if(navigator.share&&navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:"מפת העמדות שלי — 12 צירים"});return}
+    downloadCard();$("shareStatus").textContent="השיתוף הישיר אינו זמין בדפדפן זה. הכרטיס הורד לשיתוף ידני.";
+  }catch(e){if(e.name!=="AbortError")$("shareStatus").textContent="השיתוף נכשל. אפשר להוריד את הכרטיס ולשתף ידנית."}
+});
+
 $("start").addEventListener("click",start);$("restart").addEventListener("click",start);
 $("restartQuiz").addEventListener("click",()=>{if(confirm("להתחיל מחדש ולמחוק את התשובות עד כה?"))start()});
 $("back").addEventListener("click",()=>{if(pos>0){pos--;render()}});
