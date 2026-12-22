@@ -1,12 +1,12 @@
 {
   "source": "https://github.com/amitkuzi/skills",
   "branch": "main",
-  "sourceCommit": "ef3565ba4359e5205a3bd63edb26598bcf117cfa",
+  "sourceCommit": "9f38607c1b40ad64321c0f2831b95ed0dc734781",
   "skills": [
     {
       "id": "csharp-standards",
       "name": "csharp-standards",
-      "description": "Team coding standards for .NET/C# work — the Manager/Engine/Accessor three-layer architecture, immutable records and DTOs, async and CancellationToken rules, structured logging, testing requirements, and the counter-model review workflow. Use this skill for ANY task that writes, refactors, reviews, or plans C#/.NET code, adds a service or interface, touches data access, or produces a test plan — even when the user does not mention standards, architecture, or conventions explicitly.",
+      "description": "Team coding standards for .NET/C# work, applied on top of the language-agnostic fractal-docs skill (PRD, design, acceptance criteria, test plan and blind review for every project, module, feature and task) — the Manager/Engine/Accessor three-layer architecture, immutable records and DTOs, async and CancellationToken rules, structured logging, testing requirements, and the counter-model review workflow. Use this skill for ANY task that plans, writes, refactors, reviews, or tests C#/.NET code, starts a C#/.NET project, module, feature or task, adds a service or interface, touches data access, or produces a test plan — even when the user does not mention standards, architecture, documents, or conventions explicitly.",
       "summary": "My .NET/C# team standards as an agent skill: Manager/Engine/Accessor layering, immutable records, async and CancellationToken rules, structured logging, test requirements and a second-model review.",
       "repo": "https://github.com/amitkuzi/skills/tree/main/csharp-standards"
     },
