@@ -13,7 +13,7 @@ Person JSON-LD consistent with the role `Software Architect`.
 
 | File | Purpose |
 |------|---------|
-| `index.html` | Page, styles, structured data and masthead contour. |
+| `index.html` | Page, styles, structured data, interactive level and inline illustrations. |
 | `projects.json` | Existing project registry and app metadata. |
 | `projects-reviewed.json` | Reviewed source repositories and curated descriptions. |
 | `pinned.json` | Reviewed, public, non-fork profile pins in GitHub profile order. |
@@ -21,7 +21,7 @@ Person JSON-LD consistent with the role `Software Architect`.
 | `skills-reviewed.json` | Authorship review and explicit skill allowlist. |
 | `skills.json` | Generated reviewed skill catalogue. |
 | `scripts/sync-skills.mjs` | Generates Skills from one immutable commit on `amitkuzi/skills@main`. |
-| `scripts/sync-pinned.mjs` | Generates reviewed Source cards using authenticated GitHub GraphQL through `gh`. |
+| `scripts/sync-pinned.mjs` | Generates reviewed Source entries using authenticated GitHub GraphQL through `gh`. |
 | `llms.txt` | Plain-language site summary. |
 | `release.json` | Canonical release version and date; synchronized with footer and changelog. |
 | `CHANGELOG.md` | Release notes. |
@@ -41,13 +41,13 @@ before replacing the generated page/catalogue. Repository descriptions are curat
 so profile metadata cannot silently restore outdated service marketing. Private repositories
 and forks are excluded even when listed in the review file. Unpinned projects leave Source.
 
-Tools and Printed cards are hand-edited; keep the model cards and `models.json` consistent.
+Tools and Printed are hand-edited. Keep the model entries and `models.json` consistent.
 Printed includes seven original designs. Two were verified on Printables on 2026-11-06: the
 Centauri Carbon CANVAS Top Hat and Poop Collector, both by Amit Kuzi under CC BY 4.0
 on Printables. Their exact MakerWorld listings are also linked; no generic profile links are used.
 OneWall is restored based on its original parametric source, Git authorship history and
-publication records explicitly naming Amit Kuzi as the original designer. Its current platform
-license fields were not freshly confirmed, so its card carries no license badge.
+publication records explicitly naming Amit Kuzi as the original designer. The MakerWorld
+listings carry CC BY-NC 4.0 as confirmed by Amit Kuzi on 2026-12-10.
 Amit Kuzi explicitly confirmed on 2026-11-06 that all five earlier models are his original
 work and authorized restoration. Their existing listing URLs are preserved, with the
 confirmation recorded in `models.json`. No unverified platform licenses are asserted.
@@ -74,8 +74,8 @@ updates to already reviewed skills can still flow through the existing scheduled
 
 ## Publication
 
-GitHub Pages uses `main`, folder `/ (root)`. Release **1.1.4**, dated **2026-12-04**, is
-recorded in `release.json`. It increments the published 1.1.3 release.
+GitHub Pages uses `main`, folder `/ (root)`. Release **1.2.0**, dated **2026-12-23**, is
+recorded in `release.json`. It follows 1.1.5.
 The visible footer and `CHANGELOG.md` carry the same version/date; the existing test command
 checks this consistency. Deployment status must be verified separately on the live page.
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0 - 2026-12-23
+
+- Introduce the KUZI WORKS identity, self-hosted Frank Ruhl Libre and IBM Plex Sans Hebrew, and a tilt-responsive cup with a horizontal waterline. Reduced motion keeps direct tilt control without easing or hover tracking. With JavaScript disabled the cup remains a still illustration.
+- Add section navigation, a skip link, illustrated browser tools and print designs, a repository index and a skills guide. Preserve the generated Source and Skills entries.
+- Add the social preview image, theme color and Apple touch icon.
+
 ## 1.1.5 - 2026-12-10
 
 - Copy review (draft skill, approved by Amit Kuzi): meta and social descriptions, bio, tool cards, Source and Printed descriptions, section notes and footer rewritten to say what each item does for the reader.

@@ -1,9 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Amit Kuzi">
-  <title>Amit Kuzi</title>
-  <!-- Charcoal tile so the mark holds against both light and dark browser chrome.
-       Two layers instead of four: at 16px the thin top bars merge into mush. -->
-  <rect width="64" height="64" rx="14" fill="#1C2125"/>
-  <rect x="10" y="38" width="44" height="8" rx="2.5" fill="#E4632D"/>
-  <rect x="17" y="26" width="30" height="8" rx="2.5" fill="#C9A227"/>
-  <rect x="25" y="14" width="14" height="8" rx="2.5" fill="#C9A227" opacity=".6"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="KUZI WORKS"><title>KUZI WORKS</title><rect width="100" height="100" rx="23" fill="#0A2B4F"/><g transform="translate(53.72 14.52) scale(0.76)"><path d="M-60.01,17.51L-48.51,63.6A50 50 0 0 0 48.51,39.4L37.02,-6.69A4 4 0 0 0 32.17,-9.6L18.59,-6.21A4 4 0 0 0 15.68,-1.36L27.17,44.73A28 28 0 0 1 -27.17,58.27L-38.66,12.18A4 4 0 0 0 -43.51,9.27L-57.09,12.66A4 4 0 0 0 -60.01,17.51Z" fill="#FFFFFF"/><path d="M-34.01,32.48L-27.56,58.37A28.4 28.4 0 0 0 27.56,44.63L24.53,32.48Z" fill="#FFD42A"/></g></svg>
