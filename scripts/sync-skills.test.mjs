@@ -156,3 +156,25 @@ test('a missing reviewed skill preserves existing HTML and JSON', async () => {
     assert.equal(await readFile(join(rootDir, 'skills.json'), 'utf8'), 'existing catalogue');
   } finally { await rm(rootDir, { recursive: true, force: true }); }
 });
+
+test('the token goes to the GitHub API only, and a rate-limited request reports its quota', async () => {
+  const calls = [];
+  const fetchImpl = async (url, { headers }) => {
+    calls.push([new URL(url).host, headers.Authorization]);
+    return {
+      ok: true,
+      json: async () => url.includes('/commits/') ? { sha: 'a'.repeat(40) } : { tree: [{ path: 'demo/SKILL.md', type: 'blob' }] },
+      text: async () => '---\nname: demo\ndescription: Demo\n---\n'
+    };
+  };
+  await loadPublicSkills(fetchImpl, ['demo'], {}, 'test-token');
+  assert.deepEqual(calls, [
+    ['api.github.com', 'Bearer test-token'],
+    ['api.github.com', 'Bearer test-token'],
+    ['raw.githubusercontent.com', undefined]
+  ]);
+
+  await assert.rejects(loadPublicSkills(async () => ({
+    ok: false, status: 403, headers: new Headers({ 'x-ratelimit-remaining': '0' })
+  }), ['demo']), /403, rate limit remaining: 0/);
+});

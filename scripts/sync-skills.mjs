@@ -101,15 +101,19 @@ export function replaceGeneratedSkills(html, renderedCards) {
   return `${html.slice(0, contentStart)}\n${renderedCards}\n      ${html.slice(end)}`;
 }
 
-async function fetchJson(fetchImpl, url) {
+async function fetchJson(fetchImpl, url, token) {
   const response = await fetchImpl(url, {
     headers: {
       Accept: 'application/vnd.github+json',
-      'User-Agent': 'amitkuzi.github.io-skills-sync'
+      'User-Agent': 'amitkuzi.github.io-skills-sync',
+      // Anonymous API calls share a small per-IP quota with other Actions runners and get a 403 when it runs out.
+      ...(token ? { Authorization: `Bearer ${token}` } : {})
     }
   });
   if (!response.ok) {
-    throw new Error(`GitHub request failed (${response.status}) for ${url}`);
+    const remaining = response.headers?.get('x-ratelimit-remaining');
+    const quota = remaining == null ? '' : `, rate limit remaining: ${remaining}`;
+    throw new Error(`GitHub request failed (${response.status}${quota}) for ${url}`);
   }
   return response.json();
 }
@@ -124,19 +128,19 @@ async function fetchText(fetchImpl, url) {
   return response.text();
 }
 
-export async function loadPublicSkills(fetchImpl, reviewedSkills, summaries = {}) {
+export async function loadPublicSkills(fetchImpl, reviewedSkills, summaries = {}, token) {
   if (!Array.isArray(reviewedSkills) || reviewedSkills.length === 0 ||
       reviewedSkills.some((id) => typeof id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(id)) ||
       new Set(reviewedSkills).size !== reviewedSkills.length) {
     throw new Error('A non-empty, unique list of reviewed skill folder names is required.');
   }
   const branch = BRANCH;
-  const commit = await fetchJson(fetchImpl, `${API_ROOT}/commits/${encodeURIComponent(branch)}`);
+  const commit = await fetchJson(fetchImpl, `${API_ROOT}/commits/${encodeURIComponent(branch)}`, token);
   const sourceCommit = commit.sha;
   if (typeof sourceCommit !== 'string' || !/^[a-f0-9]{40}$/i.test(sourceCommit)) {
     throw new Error('GitHub commit response has no valid commit SHA.');
   }
-  const tree = await fetchJson(fetchImpl, `${API_ROOT}/git/trees/${sourceCommit}?recursive=1`);
+  const tree = await fetchJson(fetchImpl, `${API_ROOT}/git/trees/${sourceCommit}?recursive=1`, token);
   if (tree.truncated) {
     throw new Error('GitHub returned a truncated repository tree; refusing a partial sync.');
   }
@@ -169,12 +173,12 @@ export async function loadPublicSkills(fetchImpl, reviewedSkills, summaries = {}
   };
 }
 
-export async function syncSkills({ fetchImpl = fetch, rootDir } = {}) {
+export async function syncSkills({ fetchImpl = fetch, rootDir, token = process.env.GH_TOKEN } = {}) {
   const projectRoot = rootDir || resolve(dirname(fileURLToPath(import.meta.url)), '..');
   const indexPath = resolve(projectRoot, 'index.html');
   const skillsPath = resolve(projectRoot, 'skills.json');
   const review = JSON.parse(await readFile(resolve(projectRoot, 'skills-reviewed.json'), 'utf8'));
-  const catalogue = await loadPublicSkills(fetchImpl, review.skills, review.summaries);
+  const catalogue = await loadPublicSkills(fetchImpl, review.skills, review.summaries, token);
   const index = await readFile(indexPath, 'utf8');
   const updatedIndex = replaceGeneratedSkills(index, renderSkillCards(catalogue.skills, catalogue.branch));
 

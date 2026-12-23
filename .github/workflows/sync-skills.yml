@@ -24,6 +24,8 @@ jobs:
       - name: Test the sync scripts
         run: node --test scripts/sync-skills.test.mjs scripts/sync-pinned.test.mjs
       - name: Sync skills from amitkuzi/skills
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: node scripts/sync-skills.mjs
       - name: Sync public GitHub profile pins
         env:
