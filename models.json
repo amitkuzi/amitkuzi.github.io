@@ -1,6 +1,6 @@
 {
   "_note": "Only designs with verified authorship are included. Review origin before adding a listing.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-23",
   "profiles": [],
   "models": [
     {
@@ -154,6 +154,28 @@
         "listingNote": "Exact title, summary and listing URL retained from the previous portfolio catalogue. No platform license is asserted.",
         "makerWorldLicense": "CC BY-NC 4.0",
         "makerWorldLicenseConfirmed": "Amit Kuzi confirmed on 2026-12-10 that his MakerWorld designs use CC BY-NC 4.0."
+      }
+    },
+    {
+      "id": "moonlit-ridge-glow-case",
+      "title": "Moonlit Ridge – Glow Case for Pixel 7 Pro",
+      "summary": "A flexible Pixel 7 Pro case with a moon and mountain ridge that glow in the dark. The glow layer sits below the surface, away from wear. PEBA and glow TPU; STL and 3MF included.",
+      "tool": null,
+      "links": [
+        {
+          "platform": "Printables",
+          "url": "https://www.printables.com/model/1973383-moonlit-ridge-glow-case-for-pixel-7-pro"
+        },
+        {
+          "platform": "MakerWorld",
+          "url": "https://makerworld.com/en/models/3897886-moonlit-ridge-glow-case-for-pixel-7-pro"
+        }
+      ],
+      "provenance": {
+        "verifiedOn": "2026-12-23",
+        "author": "Amit Kuzi",
+        "license": "CC BY-NC 4.0",
+        "evidence": "The Printables page is marked by the author as their own original creation."
       }
     }
   ]

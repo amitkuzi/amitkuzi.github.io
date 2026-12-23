@@ -3,7 +3,7 @@
 Software Architect based in Holon, Israel. Building software since 1997.
 Open to software engineering and architecture roles.
 This host (amitkuzi.github.io) carries the working artifacts — live tools, source repositories,
-Agent Skills and seven original printed designs. The writing, case studies and contact details live at
+Agent Skills and eight original printed designs. The writing, case studies and contact details live at
 https://amitkuzi.com
 
 The canonical entity record is https://amitkuzi.com/#amit-kuzi — every schema block on this host
@@ -45,6 +45,9 @@ non-fork repositories are included; new pins are not added automatically.
   A low-profile hanger that mounts under a desk edge and keeps headphones off the work surface. Original design by Amit Kuzi; MakerWorld license: CC BY-NC 4.0.
 - **Pour-Over Coffee Glass Stabilizer Ring** - https://makerworld.com/en/models/2494091-pour-over-coffee-glass-stabilizer-ring
   A ring that steadies a pour-over cone on a glass carafe. Original design by Amit Kuzi; MakerWorld license: CC BY-NC 4.0.
+- **Moonlit Ridge – Glow Case for Pixel 7 Pro** - https://www.printables.com/model/1973383-moonlit-ridge-glow-case-for-pixel-7-pro
+  A flexible Pixel 7 Pro case with a moon and mountain ridge that glow in the dark. The glow layer sits below the surface, away from wear. PEBA and glow TPU; STL and 3MF included. Original design by Amit Kuzi; license: CC BY-NC 4.0.
+  MakerWorld: https://makerworld.com/en/models/3897886-moonlit-ridge-glow-case-for-pixel-7-pro
 
 Authorship reviewed on 2026-11-06; Amit Kuzi confirmed authorship of all five earlier designs.
 Source and confirmation provenance is recorded in models.json.

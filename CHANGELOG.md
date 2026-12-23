@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.1 - 2026-12-23
+
+- Add the Moonlit Ridge glow case for Pixel 7 Pro to Printed, with its Printables and MakerWorld links.
+
 ## 1.2.0 - 2026-12-23
 
 - Introduce the KUZI WORKS identity, self-hosted Frank Ruhl Libre and IBM Plex Sans Hebrew, and a tilt-responsive cup with a horizontal waterline. Reduced motion keeps direct tilt control without easing or hover tracking. With JavaScript disabled the cup remains a still illustration.

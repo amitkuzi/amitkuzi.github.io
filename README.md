@@ -17,7 +17,7 @@ Person JSON-LD consistent with the role `Software Architect`.
 | `projects.json` | Existing project registry and app metadata. |
 | `projects-reviewed.json` | Reviewed source repositories and curated descriptions. |
 | `pinned.json` | Reviewed, public, non-fork profile pins in GitHub profile order. |
-| `models.json` | Seven original designs, with links and provenance. |
+| `models.json` | Eight original designs, with links and provenance. |
 | `skills-reviewed.json` | Authorship review and explicit skill allowlist. |
 | `skills.json` | Generated reviewed skill catalogue. |
 | `scripts/sync-skills.mjs` | Generates Skills from one immutable commit on `amitkuzi/skills@main`. |
@@ -42,7 +42,7 @@ so profile metadata cannot silently restore outdated service marketing. Private 
 and forks are excluded even when listed in the review file. Unpinned projects leave Source.
 
 Tools and Printed are hand-edited. Keep the model entries and `models.json` consistent.
-Printed includes seven original designs. Two were verified on Printables on 2026-11-06: the
+Printed includes eight original designs. Two were verified on Printables on 2026-11-06: the
 Centauri Carbon CANVAS Top Hat and Poop Collector, both by Amit Kuzi under CC BY 4.0
 on Printables. Their exact MakerWorld listings are also linked; no generic profile links are used.
 OneWall is restored based on its original parametric source, Git authorship history and
@@ -74,8 +74,8 @@ updates to already reviewed skills can still flow through the existing scheduled
 
 ## Publication
 
-GitHub Pages uses `main`, folder `/ (root)`. Release **1.2.0**, dated **2026-12-23**, is
-recorded in `release.json`. It follows 1.1.5.
+GitHub Pages uses `main`, folder `/ (root)`. Release **1.2.1**, dated **2026-12-23**, is
+recorded in `release.json`. It follows 1.2.0.
 The visible footer and `CHANGELOG.md` carry the same version/date; the existing test command
 checks this consistency. Deployment status must be verified separately on the live page.
 
