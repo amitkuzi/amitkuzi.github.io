@@ -11,9 +11,8 @@ points there rather than declaring a competing identity.
 
 ## Live tools
 
-- **OneWall** — https://amitkuzi.github.io/OneWall/ — browser-based parametric customizer for
-  vase-mode bins/containers and Gridfinity bins and baseplates. OpenSCAD model re-implemented in
-  JavaScript, Three.js preview, client-side CSG, export to STL / 3MF.
+- **OneWall** — https://amitkuzi.github.io/OneWall/ — browser-based parametric 3D-print designer.
+  Create custom 3D-print designs in six browser-based modes: vase-mode bins, Gridfinity bins and baseplates, magnetic bayonet connectors, containers, compartment trays, and hinged or lift-off boxes. Configure dimensions, textures, dividers, hinges and closures; add breakaway 45° fins for tilted printing. Preview in 3D, save your design session, and export STL, 3MF or faceted STEP for CAD reference.
   Docs: https://amitkuzi.github.io/OneWall/about.html · Source: https://github.com/amitkuzi/OneWall
 - **localViewer** — https://amitkuzi.github.io/localViewer/ — local-first viewer for Markdown,
   YAML, CSV, STL, 3MF, STEP, OpenSCAD and images. Files are parsed in the browser and never

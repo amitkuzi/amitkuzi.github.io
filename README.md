@@ -74,8 +74,8 @@ updates to already reviewed skills can still flow through the existing scheduled
 
 ## Publication
 
-GitHub Pages uses `main`, folder `/ (root)`. Release **1.2.1**, dated **2026-12-23**, is
-recorded in `release.json`. It follows 1.2.0.
+GitHub Pages uses `main`, folder `/ (root)`. Release **1.2.2**, dated **2026-12-26**, is
+recorded in `release.json`. It follows 1.2.1.
 The visible footer and `CHANGELOG.md` carry the same version/date; the existing test command
 checks this consistency. Deployment status must be verified separately on the live page.
 

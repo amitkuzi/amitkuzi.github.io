@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.2 - 2026-12-26
+
+- Update the OneWall card and machine-readable descriptions to reflect its six design modes, hinged boxes, compartment trays, breakaway fins, session saving and available export formats.
+- Add the canonical Brandkit ICO fallback and a 12axes favicon without changing its security policy.
+
 ## 1.2.1 - 2026-12-23
 
 - Add the Moonlit Ridge glow case for Pixel 7 Pro to Printed, with its Printables and MakerWorld links.

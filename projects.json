@@ -12,8 +12,8 @@
     {
       "id": "onewall",
       "name": "OneWall",
-      "tagline": "Parametric vase-mode bin and container customizer",
-      "description": "A single OpenSCAD model exposed as an interactive browser customizer. Three controllable height sections, textured wall patterns, live Three.js preview, STL export — all generated client-side.",
+      "tagline": "Parametric 3D-print designer for bins, trays and boxes",
+      "description": "Create custom 3D-print designs in six browser-based modes: vase-mode bins, Gridfinity bins and baseplates, magnetic bayonet connectors, containers, compartment trays, and hinged or lift-off boxes. Configure dimensions, textures, dividers, hinges and closures; add breakaway 45° fins for tilted printing. Preview in 3D, save your design session, and export STL, 3MF or faceted STEP for CAD reference.",
       "repo": "https://github.com/amitkuzi/OneWall",
       "live": "https://amitkuzi.github.io/OneWall/",
       "caseStudy": "https://amitkuzi.com/projects/onewall/",
