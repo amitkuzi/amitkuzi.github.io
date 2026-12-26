@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.3 - 2026-12-27
+
+- Add seven distinct local SVG process infographics alongside the reviewed Skills descriptions; preserve those descriptions and their links.
+- Keep generated Skills cards in sync with the reviewed catalogue and use a responsive two-column/one-column layout.
+
 ## 1.2.2 - 2026-12-26
 
 - Update the OneWall card and machine-readable descriptions to reflect its six design modes, hinged boxes, compartment trays, breakaway fins, session saving and available export formats.

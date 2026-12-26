@@ -12,6 +12,28 @@ import {
   syncSkills
 } from './sync-skills.mjs';
 
+test('every currently reviewed skill has a distinct local, accessible infographic', async () => {
+  const catalogue = JSON.parse(await readFile(new URL('../skills.json', import.meta.url), 'utf8'));
+  const html = renderSkillCards(catalogue.skills, catalogue.branch);
+  const paths = [...html.matchAll(/class="skill-infographic" src="(brand\/skills\/[a-z0-9-]+\.svg)" alt="" width="144" height="112"/g)].map(m => m[1]);
+  assert.equal(paths.length, catalogue.skills.length);
+  assert.equal(new Set(paths).size, paths.length);
+  for (const skill of catalogue.skills) assert.ok(paths.includes(`brand/skills/${skill.id}.svg`));
+  for (const path of paths) {
+    const svg = await readFile(new URL(`../${path}`, import.meta.url), 'utf8');
+    assert.match(svg, /viewBox="0 0 144 112"/);
+    assert.doesNotMatch(svg, /<script|<foreignObject|\bon\w+=|\bhref=/i);
+  }
+  const index = await readFile(new URL('../index.html', import.meta.url), 'utf8');
+  assert.equal(replaceGeneratedSkills(index, html), index, 'checked-in HTML must match generated cards');
+});
+
+test('infographic selection uses only reviewed stable IDs; unknown or malicious IDs stay text-only', () => {
+  const base = { name: 'renamed-skill', summary: 'Same summary', repo: 'https://example.com' };
+  assert.match(renderSkillCards([{ ...base, id: 'adhd-hebrew' }], 'main'), /brand\/skills\/adhd-hebrew\.svg/);
+  assert.doesNotMatch(renderSkillCards([{ ...base, id: '../../secret' }, { ...base, id: '__proto__' }], 'main'), /skill-infographic|secret|__proto__/);
+});
+
 test('findPublicSkillPaths includes only top-level skill manifests', () => {
   const paths = findPublicSkillPaths([
     { path: 'alpha/SKILL.md', type: 'blob' },

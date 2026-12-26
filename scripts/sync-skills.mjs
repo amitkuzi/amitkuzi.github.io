@@ -77,6 +77,16 @@ export function escapeHtml(value) {
     .replaceAll("'", '&#39;');
 }
 
+const SKILL_INFOGRAPHICS = Object.freeze({
+  'adhd-hebrew': 'brand/skills/adhd-hebrew.svg',
+  'csharp-standards': 'brand/skills/csharp-standards.svg',
+  'refactor': 'brand/skills/refactor.svg',
+  'report': 'brand/skills/report.svg',
+  'slant3d': 'brand/skills/slant3d.svg',
+  'stage-gate': 'brand/skills/stage-gate.svg',
+  'visual-manual': 'brand/skills/visual-manual.svg',
+});
+
 export function renderSkillCards(skills, branch) {
   const branchLabel = escapeHtml(branch);
   return skills.map((skill) => {
@@ -84,8 +94,13 @@ export function renderSkillCards(skills, branch) {
     // A reviewed human-facing summary wins; the SKILL.md description is written for agents.
     const description = escapeHtml(skill.summary || skill.description);
     const repo = escapeHtml(skill.repo);
+    // Stable reviewed id, never the mutable display name or untrusted path.
+    const infographic = Object.hasOwn(SKILL_INFOGRAPHICS, skill.id) ? SKILL_INFOGRAPHICS[skill.id] : null;
+    const body = infographic
+      ? `<div class="rd skill-description"><img class="skill-infographic" src="${infographic}" alt="" width="144" height="112" loading="lazy" decoding="async"><div>${description}</div></div>`
+      : `<div class="rd">${description}</div>`;
     return `      <div class="repo"><div class="rn"><a href="${repo}">${name}</a></div>\n` +
-      `        <div class="rd">${description}</div>\n` +
+      `        ${body}\n` +
       `        <div class="rm">Agent Skill · Public · <b>${branchLabel}</b></div></div>`;
   }).join('\n');
 }

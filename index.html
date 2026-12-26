@@ -334,6 +334,17 @@ h3 { font-size:clamp(2.5rem,4vw,3.5rem); letter-spacing:-.016em }
 .lede { max-width:36em; font-size:1.0625rem; text-wrap:pretty }
 .handbook > div:last-child,#skills .repos { display:contents }
 #skills .repo,#skills .note { border-top:1px solid var(--line); padding-top:1.25rem }
+/* Skills only: editorial diagrams beside, not instead of, the reviewed description. */
+#skills { grid-template-columns:repeat(2,minmax(0,1fr)) }
+#skills > div:first-child,#skills .note { grid-column:1/-1 }
+#skills .skill-description { display:grid; grid-template-columns:clamp(6.5rem,11vw,8rem) minmax(0,1fr); gap:1rem; align-items:start }
+#skills .skill-infographic { width:100%; height:auto; display:block; aspect-ratio:144/112 }
+@media (max-width:52rem) { #skills { grid-template-columns:minmax(0,1fr) } }
+@media (max-width:32rem) {
+  #skills .skill-description { display:flow-root }
+  #skills .skill-infographic { float:left; width:7rem; margin:0 .8rem .4rem 0 }
+}
+@media (max-width:25rem) { #skills .skill-infographic { width:6.75rem } }
 #skills .rm { margin-top:.6rem }
 #skills .note { margin:0; font-size:1rem; text-wrap:pretty }
 #skills:has(.repo:nth-child(3n+2):last-child) .note { grid-column:1/-1 }
@@ -767,25 +778,25 @@ footer img { width:8rem }
       <div class="repos">
       <!-- skills:auto:start -->
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/csharp-standards">csharp-standards</a></div>
-        <div class="rd">My .NET/C# team standards as an agent skill: Manager/Engine/Accessor layering, immutable records, async and CancellationToken rules, structured logging, test requirements and a second-model review.</div>
+        <div class="rd skill-description"><img class="skill-infographic" src="brand/skills/csharp-standards.svg" alt="" width="144" height="112" loading="lazy" decoding="async"><div>My .NET/C# team standards as an agent skill: Manager/Engine/Accessor layering, immutable records, async and CancellationToken rules, structured logging, test requirements and a second-model review.</div></div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/adhd-hebrew">hebrew-adhd</a></div>
-        <div class="rd">Makes an agent answer in short, scannable Hebrew with the bottom line first, for readers with ADHD. It also fixes text typed in the wrong Hebrew/English keyboard layout.</div>
+        <div class="rd skill-description"><img class="skill-infographic" src="brand/skills/adhd-hebrew.svg" alt="" width="144" height="112" loading="lazy" decoding="async"><div>Makes an agent answer in short, scannable Hebrew with the bottom line first, for readers with ADHD. It also fixes text typed in the wrong Hebrew/English keyboard layout.</div></div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/refactor">refactor</a></div>
-        <div class="rd">Behaviour-preserving refactoring in any language: long functions become short, well-named steps, pure logic is split from I/O, and duplicated code becomes small helpers. Based on Clean Code and SOLID.</div>
+        <div class="rd skill-description"><img class="skill-infographic" src="brand/skills/refactor.svg" alt="" width="144" height="112" loading="lazy" decoding="async"><div>Behaviour-preserving refactoring in any language: long functions become short, well-named steps, pure logic is split from I/O, and duplicated code becomes small helpers. Based on Clean Code and SOLID.</div></div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/report">report</a></div>
-        <div class="rd">Gathers information from connected tools and the web and writes a structured Hebrew report — status, research, comparison, post-mortem or periodic summary — as a Markdown document.</div>
+        <div class="rd skill-description"><img class="skill-infographic" src="brand/skills/report.svg" alt="" width="144" height="112" loading="lazy" decoding="async"><div>Gathers information from connected tools and the web and writes a structured Hebrew report — status, research, comparison, post-mortem or periodic summary — as a Markdown document.</div></div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/slant3d">slant3d</a></div>
-        <div class="rd">Prepares STEP, STL and 3MF models for repeatable FDM batch printing: assess, repair, redesign and orient them with FreeCAD and Blender.</div>
+        <div class="rd skill-description"><img class="skill-infographic" src="brand/skills/slant3d.svg" alt="" width="144" height="112" loading="lazy" decoding="async"><div>Prepares STEP, STL and 3MF models for repeatable FDM batch printing: assess, repair, redesign and orient them with FreeCAD and Blender.</div></div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/stage-gate">stage-gate</a></div>
-        <div class="rd">A checkpoint at the end of each development stage: refactor, adversarial review and a usability check, scored 0–100 and repeated until it clears 90, then a live demo and human sign-off before the next stage.</div>
+        <div class="rd skill-description"><img class="skill-infographic" src="brand/skills/stage-gate.svg" alt="" width="144" height="112" loading="lazy" decoding="async"><div>A checkpoint at the end of each development stage: refactor, adversarial review and a usability check, scored 0–100 and repeated until it clears 90, then a live demo and human sign-off before the next stage.</div></div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <div class="repo"><div class="rn"><a href="https://github.com/amitkuzi/skills/tree/main/visual-manual">visual-manual</a></div>
-        <div class="rd">Writes LEGO/IKEA-style picture manuals for assembly, installation and setup — physical builds or software — as HTML and PDF, in Hebrew and English.</div>
+        <div class="rd skill-description"><img class="skill-infographic" src="brand/skills/visual-manual.svg" alt="" width="144" height="112" loading="lazy" decoding="async"><div>Writes LEGO/IKEA-style picture manuals for assembly, installation and setup — physical builds or software — as HTML and PDF, in Hebrew and English.</div></div>
         <div class="rm">Agent Skill · Public · <b>main</b></div></div>
       <!-- skills:auto:end -->
     </div>
@@ -802,7 +813,7 @@ footer img { width:8rem }
       <div class="fm">Tools, source code, 3D-print designs and Agent Skills. For work enquiries, background and case studies: <a href="https://amitkuzi.com">amitkuzi.com</a>.</div>
     </div>
     <div class="fr">
-      Amit Kuzi<br>Holon · Israel<br>Since 1997<br><span id="release">Version 1.2.2 &middot; 2026-12-26</span>
+      Amit Kuzi<br>Holon · Israel<br>Since 1997<br><span id="release">Version 1.2.3 &middot; 2026-12-27</span>
     </div>
     <a class="return" href="#top">
       <svg viewBox="-30 -30 60 60" fill="none" aria-hidden="true">

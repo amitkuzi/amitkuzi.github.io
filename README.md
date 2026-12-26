@@ -72,10 +72,14 @@ commits changed generated files and requests a Pages build. It retains its exist
 allowlists; new skills and profile pins cannot appear without a review-file change. Content
 updates to already reviewed skills can still flow through the existing scheduled workflow.
 
+The local Skills infographics are keyed by reviewed stable skill ID in `scripts/sync-skills.mjs`
+and live in `brand/skills/`. When reviewing a new authored skill, design its distinct diagram
+against the existing visual system; an unknown ID remains text-only rather than loading a guessed asset.
+
 ## Publication
 
-GitHub Pages uses `main`, folder `/ (root)`. Release **1.2.2**, dated **2026-12-26**, is
-recorded in `release.json`. It follows 1.2.1.
+GitHub Pages uses `main`, folder `/ (root)`. Release **1.2.3**, dated **2026-12-27**, is
+recorded in `release.json`. It follows 1.2.2.
 The visible footer and `CHANGELOG.md` carry the same version/date; the existing test command
 checks this consistency. Deployment status must be verified separately on the live page.
 
